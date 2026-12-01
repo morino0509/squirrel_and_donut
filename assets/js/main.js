@@ -4,14 +4,13 @@
 
 
 $(".openbtn").click(function(){
-    $(this).toggleClass('active');      // ボタンのアクティブ切り替え
-    $(".drawer").toggleClass('active'); // ドロワーの表示切り替え
+    $(this).toggleClass('active');
+    $(".drawer").toggleClass('active');
 });
 
-// ドロワー内のリンクがクリックされたら閉じる
 $(".drawer a").click(function(){
-    $(".drawer").removeClass('active'); // ドロワーを閉じる
-    $(".openbtn").removeClass('active'); // ボタンも元に戻す
+    $(".drawer").removeClass('active');
+    $(".openbtn").removeClass('active');
 });
 
 
@@ -21,10 +20,10 @@ $(".drawer a").click(function(){
 
 $(function() {
   $('.main2').slick({
-    fade: true,              // ← フェード切り替え
-    speed: 2500,             // 切り替え時間（ゆっくり）
+    fade: true,
+    speed: 2500,
     autoplay: true,
-    autoplaySpeed: 6000,     // 表示時間
+    autoplaySpeed: 6000,
     arrows: false,
     dots: false,
     pauseOnHover: false
