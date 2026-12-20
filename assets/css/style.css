@@ -1683,8 +1683,32 @@ access */
   font-size: 1.2rem;
   margin: 0;
 
+
+
 }
 
+  .parking-inner{
+    padding: 0 7.5%;
+  }
+
+   .parking-title{
+    margin-top: 50px;
+  color: #AC4C4D;
+  font-family: Kaisei Opti;
+  font-size: 1.4rem;
+  text-align: center;
+}
+.parking-text{
+text-align: center;
+  margin-top: 20px;
+}
+
+.parking-img{
+display: block;
+margin: 20px auto 0;
+width:90%;
+  max-width: 550px;
+}
 
 /*ーーーーーー
 タブレットサイズ*/
@@ -1728,6 +1752,8 @@ access */
     margin: 16px 0 0;
   }
 
+
+
 }
 
 /*ーーーーーー
@@ -1755,6 +1781,7 @@ PCサイズ*/
   .map-frame {
     aspect-ratio: 4 / 3;
   }
+
 
 }
 
